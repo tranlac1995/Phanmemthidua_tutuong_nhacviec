@@ -427,7 +427,33 @@ footer small {
         font-size: 19px !important;
         line-height: 1.5;
     }
-}</style></head><body><header><a class="brand" href="index.html"><img src="logo.webp" alt=""><span>ĐẠI ĐỘI 8 – TIỂU ĐOÀN 8 – TRUNG ĐOÀN 43<strong>SƯ ĐOÀN 395</strong></span></a><nav><a href="index.html">⌂ Trang chủ</a><a href="tutuong.html">Công tác tư tưởng</a><a href="thidua.html">Thi đua</a><a href="quantri.html">Quản trị</a></nav></header><main><section class="hero"><h1>PHẦN MỀM HỖ TRỢ</h1><h2>CÔNG TÁC QUẢN LÝ TƯ TƯỞNG, HOẠT ĐỘNG CHẤM THI ĐUA VÀ NHẮC VIỆC</h2></section><section class="cards" aria-label="Phân hệ chức năng"><a class="card" href="tutuong.html"><img src="tutuong.webp" alt=""><div class="label"><span class="symbol">★</span>CÔNG TÁC<br>TƯ TƯỞNG</div></a><a class="card" href="thidua.html"><img src="thidua.webp" alt=""><div class="label"><span class="symbol">🏆</span>HOẠT ĐỘNG<br>THI ĐUA</div></a><a class="card" href="quantri.html"><img src="quantri.webp" alt=""><div class="label"><span class="symbol">⚙</span>QUẢN TRỊ<br>HỆ THỐNG</div></a></section><section class="stats"><div class="stat">Phân hệ chức năng<strong>03</strong></div><div class="stat">
+}footer,
+footer small {
+    font-size: 22px !important;
+    font-weight: 900 !important;
+    color: #FFE680 !important;
+    text-shadow: 0 2px 3px #500000 !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.3px !important;
+}
+
+footer small {
+    margin-top: 3px !important;
+}
+
+@media (max-width: 760px) {
+    footer,
+    footer small {
+        font-size: 15px !important;
+    }
+}.card img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 3 / 1 !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    display: block !important;
+}</style></head><body><header><a class="brand" href="index.html"><img src="logo.webp" alt=""><span> TIỂU ĐOÀN 8 – TRUNG ĐOÀN 43<strong>SƯ ĐOÀN 395</strong></span></a><nav><a href="index.html">⌂ Trang chủ</a><a href="tutuong.html">Công tác tư tưởng</a><a href="thidua.html">Thi đua</a><a href="quantri.html">Quản trị</a></nav></header><main><section class="hero"><h1>PHẦN MỀM HỖ TRỢ</h1><h2>CÔNG TÁC QUẢN LÝ TƯ TƯỞNG, HOẠT ĐỘNG CHẤM THI ĐUA VÀ NHẮC VIỆC</h2></section><section class="cards" aria-label="Phân hệ chức năng"><a class="card" href="tutuong.html"><img src="tutuong.webp" alt=""><div class="label"><span class="symbol">★</span>CÔNG TÁC<br>TƯ TƯỞNG</div></a><a class="card" href="thidua.html"><img src="thidua.webp" alt=""><div class="label"><span class="symbol">🏆</span>HOẠT ĐỘNG<br>THI ĐUA</div></a><a class="card" href="quantri.html"><img src="quantri.webp" alt=""><div class="label"><span class="symbol">⚙</span>QUẢN TRỊ<br>HỆ THỐNG</div></a></section><section class="stats"><div class="stat">Phân hệ chức năng<strong>03</strong></div><div class="stat">
     Tập thể dẫn đầu thi đua
     <strong id="topUnit">Đang tải...</strong>
 </div>
@@ -435,7 +461,7 @@ footer small {
 <div class="stat">
     Điểm thi đua cao nhất
     <strong id="topScore">—</strong>
-</div><div class="stat"><span id="date"></span><strong id="clock"></strong></div></section></main><footer>★ VỮNG VÀNG BẢN LĨNH – ĐOÀN KẾT HIỆP ĐỒNG – HOÀN THÀNH XUẤT SẮC NHIỆM VỤ ★<small>Đại úy Bùi Đức Thắng – Chính trị viên Đại đội</small></footer><script>function tick(){const d=new Date();document.getElementById('date').textContent=d.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});document.getElementById('clock').textContent=d.toLocaleTimeString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour12:false})}tick();setInterval(tick,1000);</script>
+</div><div class="stat"><span id="date"></span><strong id="clock"></strong></div></section></main><footer>Trung úy Bùi Đắc Thắng - Chính trị viên phó Đại đội<small>Trung úy Bùi Văn Hoàng – Chính trị viên phó Đại đội</small></footer><script>function tick(){const d=new Date();document.getElementById('date').textContent=d.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});document.getElementById('clock').textContent=d.toLocaleTimeString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour12:false})}tick();setInterval(tick,1000);</script>
 <button id="installApp" type="button" hidden>📲 Cài đặt ứng dụng</button>
 <script>
 (()=>{let promptEvent=null;const btn=document.getElementById('installApp');const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;btn.hidden=standalone();window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;btn.hidden=standalone()});if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(e=>console.error('Service Worker:',e))}btn.addEventListener('click',async()=>{if(promptEvent){const p=promptEvent;promptEvent=null;try{await p.prompt();const choice=await p.userChoice;if(choice.outcome==='accepted')btn.hidden=true}catch(e){alert('Không mở được hộp thoại cài đặt. Hãy thử từ menu trình duyệt.')}}else{alert(ios?'Mở bằng Safari, bấm Chia sẻ và chọn Thêm vào màn hình chính.':'Mở menu trình duyệt và chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính nếu có. Nếu chưa có, kiểm tra manifest và hai file icon.')}});window.addEventListener('appinstalled',()=>{btn.hidden=true;promptEvent=null});})();
